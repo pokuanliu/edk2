@@ -1,0 +1,14 @@
+﻿PEGA BU18 BIOS Local Linter - Version 17 - Summary
+Generated : 11/24/2026 14:55:56
+Scan Path : C:\edk2space\edk2\OemPcie
+Files     : 4
+Time      : 0.9s
+
+CPPCheck  : FAILED
+AStyle    : FAILED
+
+Report Files:
+  Pega_Cppcheck_Report.txt    - CPPCheck findings + fix suggestions
+  Pega_Astyle_Diff_Report.txt - Format diffs + auto-fix commands
+  AStyle_Reference_Fixed\               - Corrected files (if generated)
+  Pega_Lint_Summary.txt       - This summary
