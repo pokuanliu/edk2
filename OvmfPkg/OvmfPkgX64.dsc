@@ -698,6 +698,19 @@
   OvmfPkg/ResetVector/ResetVector.inf
 
   #
+  # OemPcie Module
+  #
+  OemPcie/OemPcie.inf
+
+  #
+  # PciBrowser Module
+  #
+  PciBrowser\PciBrowser.inf {
+    <LibraryClasses>
+      SortLib|MdeModulePkg/Library/BaseSortLib/BaseSortLib.inf
+  }
+
+  #
   # SEC Phase modules
   #
   OvmfPkg/Sec/SecMain.inf {
