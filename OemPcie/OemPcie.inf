@@ -1,0 +1,41 @@
+## @file
+#
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = OemPcie
+  FILE_GUID                      = 8402b06a-61ca-4989-b441-9a85f867d18d
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+#
+# The following information is for reference only and not required by the build tools.
+#
+#  VALID_ARCHITECTURES           = IA32 X64 EBC
+#
+
+[Sources]
+  OemPcie.c
+  OemPcie.h
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  UefiApplicationEntryPoint
+  PrintLib
+  BaseLib  
+  IoLib  
+
+[Guids]
+
+[Protocols]
+  gEfiShellParametersProtocolGuid       ## CONSUMES
+
+

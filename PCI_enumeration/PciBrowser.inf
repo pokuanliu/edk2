@@ -1,0 +1,28 @@
+[Defines]
+  INF_VERSION                    = 0x0001001A
+  BASE_NAME                      = PciBrowser
+  FILE_GUID                      = 4c2e8a61-4f6a-4c1a-9f2e-bd2e0e65d6b7
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  PciBrowser.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiBootServicesTableLib
+  MemoryAllocationLib
+  BaseLib
+  PrintLib
+
+[Protocols]
+  gEfiPciIoProtocolGuid
+  gEfiSimpleTextInputExProtocolGuid
+
+[Guids]
+
+[Pcd]
