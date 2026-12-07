@@ -1,0 +1,22 @@
+[Defines]
+  INF_VERSION            = 0x0001001A
+  BASE_NAME              = OemNVRAM
+  FILE_GUID              = 2d2a78f9-5d80-4b9f-8f3d-2b7a2a0e9a01
+  MODULE_TYPE            = UEFI_APPLICATION
+  VERSION_STRING         = 1.0
+  ENTRY_POINT            = ShellCEntryLib
+
+[Sources]
+  OemNVRAM.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  ShellPkg/ShellPkg.dec
+
+[LibraryClasses]
+  UefiLib
+  BaseLib
+  BaseMemoryLib
+  MemoryAllocationLib
+  PrintLib
+  ShellCEntryLib
