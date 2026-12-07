@@ -7,7 +7,7 @@
 #include "OemCmos.h"
 
 
-#define	FullBufferSize 128*sizeof(UINT32)
+#define	FullBufferSize (128*sizeof(UINT32))
 
 static UINTN		Argc;
 static CHAR16		**Argv;
@@ -294,18 +294,31 @@ UefiMain (
 	UINTN							FileSize = 0;
 	CHAR16							*Cmos1FileName = L"Cmos1.txt";
 	CHAR16							*Cmos2FileName = L"Cmos2.txt";	
-	UINT8							ReadStrBufferData[FullBufferSize] = {0};
-	UINT32							BufferData[256] = {0};
+	// UINT8							ReadStrBufferData[FullBufferSize] = {0};
+  // Fix bug
+  UINT8							ReadStrBufferData[FullBufferSize];
+  // end Fix bug
+  // Fix bug
+	// UINT32							BufferData[256] = {0};
+  UINT32							BufferData[256];
+  // end Fix bug
 	UINT8							WriteFlag = 0;
 	UINT8							BackupFlag = 0;
 	UINT8							Cmos1Flag = 0;
 	UINT8							Cmos2Flag = 0;
 	UINT8							CmosPort = 0;
-	UINT8							WriteData[FullBufferSize] = {0};
+  // Fix bug
+  // UINT8							WriteData[FullBufferSize] = {0};
+  UINT8							WriteData[FullBufferSize];
+  // end Fix bug
 	CHAR8							*TempBuffer;
 	UINT16							i = 0, j = 0;
 	
-
+  // Fix bug
+  ZeroMem (ReadStrBufferData, sizeof (ReadStrBufferData));
+  ZeroMem (BufferData, sizeof (BufferData));
+  ZeroMem (WriteData, sizeof (WriteData));
+  // end Fix bug
 	Status = GetArg ();
 
 	if (Argc < 3) {
@@ -410,6 +423,13 @@ UefiMain (
 			}			
 		}
 		
+    //warning: FileSize must not exceed the size of ReadStrBufferData.
+    if (FileSize > sizeof (ReadStrBufferData)) {
+      Print (L"FileSize (0x%x) exceeds ReadStrBufferData size (0x%x).\n",
+             FileSize, sizeof (ReadStrBufferData));
+      Status = EFI_BAD_BUFFER_SIZE;
+      return Status;
+    }
 		gBS->CopyMem(ReadStrBufferData, FileBuffer, FileSize);
 
 		i = 0;

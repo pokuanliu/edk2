@@ -6,10 +6,12 @@ echo ===== START BUILD =====
 
 call build -p OvmfPkg/OvmfPkgX64.dsc -a X64 -t VS2019 -m OemPcie/OemPcie.inf > OemPcie_build.log 2>&1
 call build -p OvmfPkg/OvmfPkgX64.dsc -a X64 -t VS2019 -m PciBrowser\PciBrowser.inf > PciBrowser_build.log 2>&1
+call build -p OvmfPkg/OvmfPkgX64.dsc -a X64 -t VS2019 -m CMOS\OemCmos.inf > OemCmos_build.log 2>&1
 if errorlevel 1 (
     echo BUILD FAILED
     findstr /n /i /c:"error C" /c:"warning C" OemPcie_build.log
     findstr /n /i /c:"error C" /c:"warning C" PciBrowser_build.log
+    findstr /n /i /c:"error C" /c:"warning C" OemCmos_build.log
     pause
     exit /b 1
 )
@@ -19,6 +21,7 @@ echo ===== START COPY =====
 
 copy /Y "C:\edk2space\edk2\Build\OvmfX64\DEBUG_VS2019\X64\OemPcie.efi" "C:\QEMU\Test\"
 copy /Y "C:\edk2space\edk2\Build\OvmfX64\DEBUG_VS2019\X64\PciBrowser.efi" "C:\QEMU\Test\"
+copy /Y "C:\edk2space\edk2\Build\OvmfX64\DEBUG_VS2019\X64\OemCmos.efi" "C:\QEMU\Test\"
 
 if errorlevel 1 (
     echo COPY FAILED

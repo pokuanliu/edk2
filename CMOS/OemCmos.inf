@@ -31,7 +31,8 @@
   UefiApplicationEntryPoint
   PrintLib
   BaseLib  
-  IoLib  
+  IoLib
+  BaseMemoryLib
 
 [Guids]
 

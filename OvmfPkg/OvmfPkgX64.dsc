@@ -711,6 +711,11 @@
   }
 
   #
+  # OemCmos Module
+  #
+  CMOS\OemCmos.inf
+
+  #
   # SEC Phase modules
   #
   OvmfPkg/Sec/SecMain.inf {
