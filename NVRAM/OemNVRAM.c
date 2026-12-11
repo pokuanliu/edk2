@@ -26,10 +26,11 @@
 #include <Library/PrintLib.h>
 #include <Library/BaseMemoryLib.h>
 #include <Library/BaseLib.h>
+#include <Library/UefiRuntimeServicesTableLib.h>
 
 STATIC
 BOOLEAN ParseGuid(IN CONST CHAR16* Str, OUT EFI_GUID* Guid) {
-    return (Str != NULL && Guid != NULL && !EFI_ERROR(GuidFromString(Str, Guid)));
+    return (Str != NULL && Guid != NULL && !EFI_ERROR(StrToGuid(Str, Guid)));
 }
 
 STATIC
@@ -109,35 +110,67 @@ EFI_STATUS ListVars(OPTIONAL EFI_GUID* Filter) {
     EFI_GUID   guid;
     CHAR16* name = NULL;
 
-    // First call to get initial size
-    st = gRT->GetNextVariableName(&nameSz, name, &guid);
-    if (st != EFI_BUFFER_TOO_SMALL) {
-        Print(L"GetNextVariableName failed: %r\n", st);
-        return st;
-    }
-    name = AllocateZeroPool(nameSz);
+    // New variables for buffer management
+    UINTN      bufferSz = 256;
+    CHAR16*    newName;
+
+    // Allocate initial buffer
+    name = AllocateZeroPool(bufferSz);
     if (!name) return EFI_OUT_OF_RESOURCES;
 
-    // Restart enumeration
-    st = gRT->GetNextVariableName(&nameSz, name, &guid);
-    while (!EFI_ERROR(st)) {
+    // Empty name means start enumeration
+    name[0] = L'\0';
+    ZeroMem(&guid, sizeof(guid));
+
+    while (1) {
+
+        // nameSz must be the actual buffer capacity
+        nameSz = bufferSz;
+
+        st = gRT->GetNextVariableName(&nameSz, name, &guid);
+
+        // Buffer is too small for the next variable name
+        if (st == EFI_BUFFER_TOO_SMALL) {
+
+            newName = ReallocatePool(
+                bufferSz,
+                nameSz,
+                name
+            );
+
+            if (newName == NULL) {
+                FreePool(name);
+                return EFI_OUT_OF_RESOURCES;
+            }
+
+            name = newName;
+            bufferSz = nameSz;
+
+            // Retry with larger buffer
+            continue;
+        }
+
+        // No more variables
+        if (st == EFI_NOT_FOUND) {
+            break;
+        }
+
+        // Other errors
+        if (EFI_ERROR(st)) {
+            Print(L"GetNextVariableName failed: %r\n", st);
+            FreePool(name);
+            return st;
+        }
+
+        // Print variable if GUID matches filter
         if (!Filter || CompareGuid(&guid, Filter)) {
             Print(L"%g  %s\n", &guid, name);
         }
-        // prepare next
-        nameSz = 0;
-        st = gRT->GetNextVariableName(&nameSz, NULL, &guid);
-        if (st == EFI_BUFFER_TOO_SMALL) {
-            FreePool(name);
-            name = AllocateZeroPool(nameSz);
-            if (!name) return EFI_OUT_OF_RESOURCES;
-            st = gRT->GetNextVariableName(&nameSz, name, &guid);
-        }
+
+        // Keep name and guid for the next call
     }
-    if (st != EFI_NOT_FOUND) {
-        Print(L"Enumeration ended with: %r\n", st);
-    }
-    if (name) FreePool(name);
+
+    FreePool(name);
     return EFI_SUCCESS;
 }
 

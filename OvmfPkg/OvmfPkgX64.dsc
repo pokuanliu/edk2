@@ -713,7 +713,12 @@
   #
   # OemCmos Module
   #
-  CMOS\OemCmos.inf
+  CMOS/OemCmos.inf
+
+  #
+  # OemNVRAM Module
+  #
+  NVRAM/OemNVRAM.inf
 
   #
   # SEC Phase modules
