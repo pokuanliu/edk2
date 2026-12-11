@@ -1,0 +1,21 @@
+[Defines]
+  INF_VERSION                    = 0x00010017
+  BASE_NAME                      = UcodeRevCsv
+  FILE_GUID                      = 66666666-7777-8888-9999-AAAAAAAAAAAA
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  UcodeRevCsv.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiLib
+  UefiBootServicesTableLib
+  BaseLib
+
+[Protocols]
+  gEfiMpServiceProtocolGuid
