@@ -721,6 +721,11 @@
   NVRAM/OemNVRAM.inf
 
   #
+  # Microcode Module
+  #
+  MicroCode\UcodeRevCsv.inf
+
+  #
   # SEC Phase modules
   #
   OvmfPkg/Sec/SecMain.inf {

@@ -1,4 +1,5 @@
 #include <Uefi.h>
+#include <Pi/PiDxeCis.h> // Fix Bug: 編譯環境在讀取 MpService.h 時，尚未取得 EFI_AP_PROCEDURE 這個型別定義，因此發生語法錯誤。
 #include <Protocol/MpService.h>
 #include <Library/UefiLib.h>
 #include <Library/UefiBootServicesTableLib.h>
@@ -49,11 +50,27 @@ UefiMain(IN EFI_HANDLE ImageHandle, IN EFI_SYSTEM_TABLE *SystemTable) {
 
   // Get total number of processors
   Status = mMp->GetNumberOfProcessors(mMp, &ProcessorCount, &EnabledProcessorCount);
-  if (EFI_ERROR(Status) || ProcessorCount == 0) ProcessorCount = 1;
+  // if (EFI_ERROR(Status) || ProcessorCount == 0) ProcessorCount = 1;
+  // Fix Bug: 當 GetNumberOfProcessors() 失敗時，程式直接假設 ProcessorCount = 1; 但是不知道系統是否真的只有一個 CPU。
+  if (EFI_ERROR(Status)) {
+    Print(L"GetNumberOfProcessors failed: %r\n", Status);
+    return Status;
+  }
+
+  if (ProcessorCount == 0) {
+    Print(L"No processors reported\n");
+    return EFI_DEVICE_ERROR;
+  }
 
   // Identify BSP index
   UINTN BspIndex = 0;
-  mMp->WhoAmI(mMp, &BspIndex);
+  // mMp->WhoAmI(mMp, &BspIndex);
+  // Fix Bug: 如果 WhoAmI() 失敗，程式應該報錯並返回，而不是假設 BSP index 為 0。
+  Status = mMp->WhoAmI(mMp, &BspIndex);
+  if (EFI_ERROR(Status)) {
+    Print(L"WhoAmI failed: %r\n", Status);
+    return Status;
+  }
 
   // Collect microcode revision on BSP
   CPU_UCODE_INFO Bsp = {.CpuIndex = BspIndex};
@@ -66,7 +83,7 @@ UefiMain(IN EFI_HANDLE ImageHandle, IN EFI_SYSTEM_TABLE *SystemTable) {
 
     EFI_PROCESSOR_INFORMATION P = {0};
     if (EFI_ERROR(mMp->GetProcessorInfo(mMp, i, &P))) continue;
-    if ((P.StatusFlag & PROCESSOR_ENABLED) == 0) continue;
+    if ((P.StatusFlag & PROCESSOR_ENABLED_BIT) == 0) continue;
 
     CPU_UCODE_INFO Ap = {.CpuIndex = i};
     EFI_STATUS st = mMp->StartupThisAP(

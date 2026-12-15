@@ -16,6 +16,7 @@
   UefiLib
   UefiBootServicesTableLib
   BaseLib
+  UefiApplicationEntryPoint
 
 [Protocols]
   gEfiMpServiceProtocolGuid
