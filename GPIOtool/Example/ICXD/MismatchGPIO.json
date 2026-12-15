@@ -1,0 +1,1939 @@
+{
+	"GPIO_INFORMATION":	[{
+			"GPIO Name":	"ETH_TIMESYNC0_GPP_W0",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_TIMESYNC1_GPP_W1",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_TIMESYNC2_GPP_W2",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_TIMESYNC3_GPP_W3",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_CLK0_GPP_W4",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_DATA0_GPP_W5",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_CLK1_GPP_W6",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_DATA1_GPP_W7",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_CLK2_GPP_W8",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_DATA2_GPP_W9",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_CLK3_GPP_W10",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_I2C_DATA3_GPP_W11",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED0_GPP_W12",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED1_GPP_W13",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED2_GPP_W14",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED3_GPP_W15",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED4_GPP_W16",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED5_GPP_W17",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED6_GPP_W18",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED7_GPP_W19",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED8_GPP_W20",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED9_GPP_W21",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED10_GPP_W22",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_LED11_GPP_W23",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_NCSI_ARB_OUT",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_SMB_CLK_GPP_W33",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_SMB_DATA_GPP_W34",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_SMB_ALERT_N_GPP_W35",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART0_RXD_GPP_W44",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART0_TXD_GPP_W45",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART1_RXD_GPP_W46",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART1_UARTETH_TXD_GPP_W47",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W48",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W49",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART0_CTS_GPP_W51",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W52",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W53",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W54",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W55",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W56",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W57",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W58",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W59",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_CLK_HOST_GPP_W60",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_DATA_HOST_GPP_W61",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_ALRT_HOST_N_GPP_W62",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML0_CLK_ME_GPP_W63",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML0_DATA_ME_GPP_W64",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML0_ALRT_ME_N_GPP_W65",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML1_CLK_ME_GPP_W66",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML1_DATA_ME_GPP_W67",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SML1_ALRT_ME_N_GPP_W68",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_MDC4_GPP_W69",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_MDIO4_GPP_W70",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W71",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W72",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_SCLK_HDMA_PCIEHP_GPP_W73",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_SDATA_HDMA_PCIEHP_GPP_W74",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_ALRT_HDMA_PCIEHP_N_GPP_W75",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ0_N_GPP_W76",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ1_N_GPP_W77",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ2_N_GPP_W78",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ3_N_GPP_W79",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ4_N_GPP_W80",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ5_N_GPP_W81",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ6_N_GPP_W82",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ7_N_GPP_W83",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ8_N_GPP_W84",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SRC_CLKREQ9_N_GPP_W85",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"CLKOUT_FLEX_SE0_GPP_W86",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"CLKOUT_FLEX_SE1_GPP_W87",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"CLKOUT_RMII1_50_GPP_W88",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"CLKOUT_RMII2_50_GPP_W89",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_W120",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"USB_OC_N_GPP_E0",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO0_GPP_E1",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO1_GPP_E2",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO2_GPP_E3",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO3_GPP_E4",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO4_GPP_E5",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO5_GPP_E6",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO6_GPP_E7",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ETH_GPIO7_GPP_E8",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SPI_TPM_CS_N_ETH_GPIO8_GPP_E9",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART12_RTS_ETH_GPIO9_GPP_E10",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART12_CTS_ETH_GPIO10_GPP_E11",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART2_RXD_ETH_GPIO11_GPP_E12",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"UART2_TXD_ETH_GPIO12_GPP_E13",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_DATA_PECI_GPP_E14",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA0_LED_N_SCLOCK0_GPP_E15",
+			"SysOutputStatus":	{
+				"PinMode":	2,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA1_LED_N_SCLOCK1_GPP_E16",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA_PDETECT0_SLOAD0_GPP_E17",
+			"SysOutputStatus":	{
+				"PinMode":	2,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA_PDETECT1_SLOAD1_GPP_E18",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA0_SDOUT_GPP_E19",
+			"SysOutputStatus":	{
+				"PinMode":	2,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA1_SDOUT_GPP_E20",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA2_LED_N_SCLOCK2_GPP_E21",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA_PDETECT2_SLOAD2_GPP_E22",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SATA2_SDOUT_GPP_E23",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SUSPWRDNACK_GPP_E43",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SUSCLK_GPP_E44",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ADR_COMPLETE_GPP_E45",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"ADR_TRIGGER_N_GPP_E46",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SLP_S3_N_GPP_E48",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"WAKE_N_GPP_E49",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"RST_BTN_N_GPP_E51",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SUS_STAT_N",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_E54",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"GPP_E55",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_CLK_PECI_GPP_E56",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"SMB_ALRT_N_PECI_GPP_E57",
+			"SysOutputStatus":	{
+				"PinMode":	3,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_CMD_GPP_E58",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_STROBE_GPP_E59",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_CLK_GPP_E60",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D0_GPP_E61",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D1_GPP_E62",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D2_GPP_E63",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D3_GPP_E64",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D4_GPP_E65",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D5_GPP_E66",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D6_GPP_E67",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"EMMC_D7_GPP_E68",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}]
+}

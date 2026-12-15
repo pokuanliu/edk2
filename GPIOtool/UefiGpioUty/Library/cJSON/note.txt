@@ -1,0 +1,2 @@
+cJSON for EDK2
+Put it on Mdepkg->Lib

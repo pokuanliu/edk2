@@ -1,0 +1,611 @@
+{
+	"GPIO_INFORMATION":	[{
+			"GPIO Name":	"AGPIO3",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	1,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO5",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO6",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO7",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO13",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO17",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO19",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO21",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO22",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO26",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO87",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO88",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO89",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO104",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO105",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO106",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO107",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO109",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO110",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO115",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO116",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO125",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO126",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO139",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO145",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO146",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO147",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO148",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO149",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO150",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO151",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO152",
+			"SysOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO256",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO257",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO258",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO259",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO265",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	1,
+				"TXDisable":	1,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}, {
+			"GPIO Name":	"AGPIO266",
+			"SysOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	1,
+				"RXDisable":	1,
+				"TXStatus":	1,
+				"RXStatus":	1
+			},
+			"ExptOutputStatus":	{
+				"PinMode":	0,
+				"TXDisable":	0,
+				"RXDisable":	0,
+				"TXStatus":	0,
+				"RXStatus":	0
+			}
+		}]
+}

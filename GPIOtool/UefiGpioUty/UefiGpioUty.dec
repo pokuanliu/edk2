@@ -1,0 +1,14 @@
+[Defines]
+  DEC_SPECIFICATION              = 0x00010005
+  PACKAGE_NAME                   = UefiGpioUtyPkg
+  PACKAGE_GUID                   = ff0c6881-0ca3-4ecd-8655-0af627ba1450
+  PACKAGE_VERSION                = 0.1
+
+[Includes]
+  Library/cJSON
+  ../StdLib/Include
+  ../StdLib/Include/X64
+  ../StdLib/Include/sys
+
+[Protocols]
+

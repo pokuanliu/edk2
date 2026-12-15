@@ -1,0 +1,34 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = cjsonlib
+  FILE_GUID                      = ec7f03c6-5a73-4e33-9cd0-b866ed0b1d78
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = cjsonlib 
+
+
+#
+#  VALID_ARCHITECTURES           = IA32 X64 IPF EBC ARM AARCH64
+#
+[Sources]
+	cJSON.c
+	cJSON_Utils.c
+	cJSON.h
+	cJSON_Utils.h
+
+[Packages]
+  MdePkg/MdePkg.dec
+  MdeModulePkg/MdeModulePkg.dec
+  StdLib/StdLib.dec
+  ShellPkg/ShellPkg.dec
+
+[LibraryClasses]
+	LibC
+  LibStdio
+  LibMath	
+	DebugLib
+  BaseMemoryLib
+
+#[BuildOptions]
+#  MSFT:*_*_*_CC_FLAGS    =  /c /Zi /nologo /Oi- /O2 /Oy- /D NDEBUG /D _LIB /D _MBCS /Gm- /EHsc /MD /fp:precise /Zc:wchar_t /Zc:forScope /FS /Gd /TC /analyze-
+

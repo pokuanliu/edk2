@@ -1,0 +1,586 @@
+{
+  "GPIO_FORMAT_VERSION": "1",
+  "GPIO_FORMAT": [
+    {
+      "GPIO_BUS": 0,
+      "GPIO_DEVICE": 31,
+      "GPIO_FUNCTION": 0,
+      "PORT_GPIOBASE": "0x48",
+      "PCH_FAMILY": [
+        {
+          "FAMILY_NAME": "6 Series/C200 Series Chipset",
+          "FAMILY_RANGE": [
+            "0x1C408086",
+            "0x1C508086",
+            "0x1D408086"
+          ],
+          "FAMILY_DEVID": [
+            "0x1C408086",
+            "0x1C418086",
+            "0x1C428086",
+            "0x1C438086",
+            "0x1C448086",
+            "0x1C458086",
+            "0x1C468086",
+            "0x1C478086",
+            "0x1C488086",
+            "0x1C498086",
+            "0x1C4A8086",
+            "0x1C4B8086",
+            "0x1C4C8086",
+            "0x1C4D8086",
+            "0x1C4E8086",
+            "0x1C4F8086",
+            "0x1C508086",
+            "0x1C528086",
+            "0x1C548086",
+            "0x1C568086",
+            "0x1C5C8086",
+            "0x1D408086",
+            "0x1D418086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "6 Series/C200 Series Chipset Family LPC Controller",
+            "Mobile SFF 6 Series Chipset Family LPC Controller",
+            "6 Series/C200 Series Chipset Family LPC Controller",
+            "Mobile 6 Series Chipset Family LPC Controller",
+            "Intel Z68 Chipset",
+            "6 Series/C200 Series Chipset Family LPC Controller",
+            "Intel P67 Chipset",
+            "Intel UM67 Chipset",
+            "6 Series/C200 Series Chipset Family LPC Controller",
+            "Intel HM65 Chipset",
+            "Intel H67 Chipset",
+            "Intel HM67 Chipset",
+            "Intel Q65 Chipset",
+            "Intel QS67 Chipset",
+            "Intel Q67 Chipset",
+            "Intel QM67 Chipset",
+            "Intel Q65 Chipset",
+            "Intel C202 Chipset",
+            "Intel C204 Chipset",
+            "Intel C206 Chipset",
+            "Intel H61 Chipset",
+            "C600/X79 series chipset LPC Controller",
+            "C600/X79 series chipset LPC Controller"
+          ]
+        },
+        {
+          "FAMILY_NAME": "7 Series/C216 Series Chipset",
+          "FAMILY_RANGE": [
+            "0x1E408086",
+            "0x1E508086"
+          ],
+          "FAMILY_DEVID": [
+            "0x1E418086",
+            "0x1E428086",
+            "0x1E438086",
+            "0x1E448086",
+            "0x1E468086",
+            "0x1E478086",
+            "0x1E488086",
+            "0x1E498086",
+            "0x1E4A8086",
+            "0x1E538086",
+            "0x1E558086",
+            "0x1E568086",
+            "0x1E578086",
+            "0x1E588086",
+            "0x1E598086",
+            "0x1E5D8086",
+            "0x1E5E8086",
+            "0x1E5F8086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "7 Series Chipset Family LPC Controller",
+            "Mobile 7 Series Chipset Family LPC Controller",
+            "Mobile SFF 7 Series Chipset Family LPC Controller",
+            "Intel Z77 Chipset",
+            "Intel Z75 Chipset",
+            "Intel Q77 Chipset",
+            "Intel Q75 Chipset",
+            "Intel B75 Chipset",
+            "Intel H77 Chipset",
+            "Intel C216 Chipset",
+            "Intel QM77 Chipset",
+            "Intel QS77 Chipset",
+            "Intel HM77 Chipset",
+            "Intel UM77 Chipset",
+            "Intel HM76 Chipset",
+            "Intel HM75 Chipset",
+            "Intel HM70 Chipset",
+            "Intel NM70 Chipset"
+          ]
+        },
+        {
+          "FAMILY_NAME": "8 Series/C220 Series Chipset",
+          "FAMILY_RANGE": [
+            "0x8C408086",
+            "0x8C508086"
+          ],
+          "FAMILY_DEVID": [
+            "0x8C418086",
+            "0x8C428086",
+            "0x8C448086",
+            "0x8C468086",
+            "0x8C498086",
+            "0x8C4A8086",
+            "0x8C4B8086",
+            "0x8C4C8086",
+            "0x8C4E8086",
+            "0x8C4F8086",
+            "0x8C508086",
+            "0x8C528086",
+            "0x8C548086",
+            "0x8C568086",
+            "0x8C5C8086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "Mobile 8 Series/C220 Series Chipset Family LPC Controller",
+            "8 Series/C220 Series Chipset Family LPC Controller",
+            "Intel Z87 Chipset",
+            "Intel Z85 Chipset",
+            "Intel HM86 Chipset",
+            "Intel H87 Chipset",
+            "Intel HM87 Chipset",
+            "Intel Q85 Chipset",
+            "Intel Q87 Chipset",
+            "Intel QM87 Chipset",
+            "Intel B85 Chipset",
+            "Intel C222 Chipset",
+            "Intel C224 Chipset",
+            "Intel C226 Chipset",
+            "Intel H81 Chipset"
+          ]
+        },
+        {
+          "FAMILY_NAME": "C610 Series/X99 Chipset  ",
+          "FAMILY_DEVID": [
+            "0x8D408086",
+            "0x8D448086",
+            "0x8D478086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "C610 Series/X99 Chipset LPC Controller",
+            "Intel C612 Chipset Wellsburg-G",
+            "Intel X99 Chipset Wellsburg-X"
+          ]
+        }
+      ],
+      "GROUP_SET": [
+        {
+          "GROUP_NAME": "Register 1",
+          "GROUP_COUNT": 32,
+          "GPIO_USE_SEL": "0",
+          "GP_IO_SEL": "0x4",
+          "GP_LVL": "0xC"
+        },
+        {
+          "GROUP_NAME": "Register 2",
+          "GROUP_COUNT": 32,
+          "GPIO_USE_SEL": "0x30",
+          "GP_IO_SEL": "0x34",
+          "GP_LVL": "0x38"
+        },
+        {
+          "GROUP_NAME": "Register 3",
+          "GROUP_COUNT": 12,
+          "GPIO_USE_SEL": "0x40",
+          "GP_IO_SEL": "0x44",
+          "GP_LVL": "0x48"
+        }
+      ]
+    },
+    {
+      "GPIO_BUS": 0,
+      "GPIO_DEVICE": 31,
+      "GPIO_FUNCTION": 0,
+      "PCH_PCR_BASE_ADDRESS": "0xFD000000",
+      "PCH_FAMILY": [
+        {
+          "FAMILY_NAME": "Intel 200(including X299 chipset)/Z370/C422 Series Chipset",
+          "FAMILY_RANGE": [
+            "0xA2C08086",
+            "0xA2D08086"
+          ],
+          "FAMILY_DEVID": [
+            "0xA2C58086",
+            "0xA2C48086",
+            "0xA2C88086",
+            "0xA2C78086",
+            "0xA2C68086",
+            "0xA2D28086",
+            "0xA2D38086",
+            "0xA2D98086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "Intel Z270 Chipset",
+            "Intel H270 Chipset",
+            "Intel B250 Chipset",
+            "Intel Q250 Chipset",
+            "Intel Q270 Chipset",
+            "Intel X299 Chipset",
+            "Intel C422 Chipset",
+            "Intel Z370 Chipset"
+          ]
+        }
+      ],
+      "GROUP_SET": [
+        {
+          "GROUP_NAME": "GPP_A",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAF",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_B",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAF",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_C",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_D",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_E",
+          "GROUP_COUNT": 13,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x580",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_F",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x5E8",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_G",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x6A8",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_H",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x768",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_I",
+          "GROUP_COUNT": 11,
+          "GROUP_COMMUNITY": "0xAC",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPD",
+          "GROUP_COUNT": 12,
+          "GROUP_COMMUNITY": "0xAD",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        }
+      ],
+      "PAD_SHIFT": {
+        "mode": 10,
+        "TxDisable": 8,
+        "RxDisable": 9,
+        "TXSTS": 0,
+        "RXSTS": 1
+      }
+    },
+    {
+      "GPIO_BUS": 0,
+      "GPIO_DEVICE": 31,
+      "GPIO_FUNCTION": 0,
+      "PCH_PCR_BASE_ADDRESS": "0xFD000000",
+      "PCH_FAMILY": [
+        {
+          "FAMILY_NAME": "Intel C620 Series Chipset",
+          "FAMILY_RANGE": [
+            "0xA2408086",
+            "0xA1C08086"
+          ],
+          "FAMILY_DEVID": [
+            "0xA2428086",
+            "0xA2438086",
+            "0xA2448086",
+            "0xA2458086",
+            "0xA2468086",
+            "0xA1C18086",
+            "0xA1C28086",
+            "0xA1C38086",
+            "0xA1C48086",
+            "0xA1C58086",
+            "0xA1C68086",
+            "0xA1C78086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "Intel C624 Series Chipset Supersku",
+            "Intel C627 Series Chipset Supersku",
+            "Intel C621 Series Chipset Supersku",
+            "Intel C627 Series Chipset Supersku",
+            "Intel C628 Series Chipset Supersku",
+            "Intel C621 Series Chipset (QS/PRQ)",
+            "Intel C622 Series Chipset (QS/PRQ)",
+            "Intel C624 Series Chipset (QS/PRQ)",
+            "Intel C625 Series Chipset (QS/PRQ)",
+            "Intel C626 Series Chipset (QS/PRQ)",
+            "Intel C627 Series Chipset (QS/PRQ)",
+            "Intel C628 Series Chipset (QS/PRQ)"
+          ]
+        }
+      ],
+      "GROUP_SET": [
+        {
+          "GROUP_NAME": "GPP_A",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAF",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_B",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAF",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_C",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_D",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_E",
+          "GROUP_COUNT": 13,
+          "GROUP_COMMUNITY": "0xAE",
+          "GROUP_PADCFG": "0x580",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_F",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAF",
+          "GROUP_PADCFG": "0x580",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_G",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0x11",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_H",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0x11",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_I",
+          "GROUP_COUNT": 11,
+          "GROUP_COMMUNITY": "0xAC",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_J",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xAB",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_K",
+          "GROUP_COUNT": 11,
+          "GROUP_COMMUNITY": "0xAB",
+          "GROUP_PADCFG": "0x4C0",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPP_L",
+          "GROUP_COUNT": 20,
+          "GROUP_COMMUNITY": "0x11",
+          "GROUP_PADCFG": "0x580",
+          "GROUP_NEXTPADCFG": 8
+        },
+        {
+          "GROUP_NAME": "GPD",
+          "GROUP_COUNT": 12,
+          "GROUP_COMMUNITY": "0xAD",
+          "GROUP_PADCFG": "0x400",
+          "GROUP_NEXTPADCFG": 8
+        }
+      ],
+      "PAD_SHIFT": {
+        "mode": 10,
+        "TxDisable": 8,
+        "RxDisable": 9,
+        "TXSTS": 0,
+        "RXSTS": 1
+      }
+    },
+    {
+      "GPIO_BUS": 0,
+      "GPIO_DEVICE": 20,
+      "GPIO_FUNCTION": 3,
+      "AMD_GPIO_BASE_ADDRESS": "0xFED80000",
+      "PCH_FAMILY": [
+        {
+          "FAMILY_NAME": "AMD_Family_17h_Models_30h-3Fh",
+          "FAMILY_RANGE": [
+            "0x790E1022"
+          ],
+          "FAMILY_DEVID": [
+            "0x790E1022"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "Geona"
+          ]
+        }
+      ],
+      "GROUP_SET": [
+        {
+          "GROUP_NAME": "GPIO",
+          "GROUP_COUNT": 256,
+          "GROUP_COMMUNITY": "0x00",
+          "GROUP_PADCFG": "0x1500",
+          "GROUP_NEXTPADCFG": 4,
+          "IOMUX_PADCFG": "0x0D00",
+          "IOMUX_NEXTPADCDF": 1
+        },
+        {
+          "GROUP_NAME": "RMTGPIO",
+          "GROUP_COUNT": 11,
+          "GROUP_COMMUNITY": "0x00",
+          "GROUP_PADCFG": "0x1200",
+          "GROUP_NEXTPADCFG": 4,
+          "IOMUX_PADCFG": "0x0D64",
+          "IOMUX_NEXTPADCDF": 1
+        }
+      ],
+      "PAD_SHIFT": {
+        "mode": 0,
+        "TxDisable": 23,
+        "RxDisable": 24,
+        "TXSTS": 22,
+        "RXSTS": 16
+        
+      }
+    },
+    {
+      "GPIO_BUS": 0,
+      "GPIO_DEVICE": 31,
+      "GPIO_FUNCTION": 0,
+      "PCH_PCR_BASE_ADDRESS": "0xFD000000",
+      "PCH_FAMILY": [
+        {
+          "FAMILY_NAME": "Intel IceLake D HCC Chipset",
+          "FAMILY_RANGE": [
+            "0x18DC8086"
+          ],
+          "FAMILY_DEVID": [
+            "0x18DC8086"
+          ],
+          "FAMILY_DEVID_NAME": [
+            "ICXD"
+          ]
+        }
+      ],
+      "GROUP_SET": [
+        {
+          "GROUP_NAME": "WEST2(A)",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xC2",
+          "GROUP_PADCFG": "0x800",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "WEST3(B)",
+          "GROUP_COUNT": 8,
+          "GROUP_COMMUNITY": "0xC2",
+          "GROUP_PADCFG": "0xa00",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "WEST01(C)",
+          "GROUP_COUNT": 23,
+          "GROUP_COMMUNITY": "0xC2",
+          "GROUP_PADCFG": "0xb00",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "WEST5(D)",
+          "GROUP_COUNT": 19,
+          "GROUP_COMMUNITY": "0xC2",
+          "GROUP_PADCFG": "0xc70",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "WESTB(H)",
+          "GROUP_COUNT": 4,
+          "GROUP_COMMUNITY": "0xC2",
+          "GROUP_PADCFG": "0xf80",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "EAST2(L)",
+          "GROUP_COUNT": 24,
+          "GROUP_COMMUNITY": "0xC5",
+          "GROUP_PADCFG": "0x800",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "EAST0(N)",
+          "GROUP_COUNT": 12,
+          "GROUP_COMMUNITY": "0xC5",
+          "GROUP_PADCFG": "0xab0",
+          "GROUP_NEXTPADCFG": 16
+        },
+        {
+          "GROUP_NAME": "EMMC(O)",
+          "GROUP_COUNT": 11,
+          "GROUP_COMMUNITY": "0xC5",
+          "GROUP_PADCFG": "0xba0",
+          "GROUP_NEXTPADCFG": 16
+        }
+      ],
+      "PAD_SHIFT": {
+        "mode": 10,
+        "TxDisable": 8,
+        "RxDisable": 9,
+        "TXSTS": 0,
+        "RXSTS": 1
+        
+      }
+    }
+  ]
+}
