@@ -650,7 +650,7 @@ int DumpcJsonFile_Write(char *outputFile, GPIO_Platform_Table ptr_p, Common_Info
 	
 	cJSON_AddStringToObject(root, "GPIO_FORMAT_VERSION", c.Table_Version);
 	cJSON_AddStringToObject(root, "PRODUCT_NAME", c.Product_Name);
-	char *str = "";
+	char str[16];
 	sprintf(str, "0x%X", c.PCH_Device_ID);	//int to string
 	//printf("%s\n", str);
 	cJSON_AddStringToObject(root, "PCH_DEVICE_ID", str);

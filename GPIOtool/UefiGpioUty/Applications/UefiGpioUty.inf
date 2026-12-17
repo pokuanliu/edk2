@@ -30,29 +30,34 @@
   cjsonfunction.c
   
 [Packages]
-  StdLib/StdLib.dec	
   MdePkg/MdePkg.dec
   ShellPkg/ShellPkg.dec
-  UefiGpioUty/UefiGpioUty.dec
+  GPIOtool/UefiGpioUty/UefiGpioUty.dec
 
 [Protocols] 
   gEfiPciIoProtocolGuid			## TO_START 
   gEfiPciRootBridgeIoProtocolGuid
   gEfiSmbiosProtocolGuid		## TO SMBIOS 	
+  gEfiShellProtocolGuid			## Shell protocol (CCompat file I/O)
 
 [Depex]
   gEfiSmbiosProtocolGuid 
 
 [LibraryClasses]
-  LibC
-  LibStdio
-  LibMath
-  DevShell 	#This Class can help "create file" function work
+  CCompat	           #C standard library compatibility
   UefiLib
   ShellLib
 
   ShellCEntryLib
   UefiBootServicesTableLib
+  BaseLib
+  BaseMemoryLib
+  MemoryAllocationLib
   IoLib		           #MmioWrite() Used
   cjsonlib	           #cJSON
   PciLib	           #GbtGPIOLib
+
+[BuildOptions]
+  # This legacy tool was written without /W4 cleanliness; suppress warnings
+  # (the original GPIO build used the same setting via its own DSC).
+  MSFT:*_*_*_CC_FLAGS = /w /WX-

@@ -1,0 +1,38 @@
+## @file
+# C compatibility library for UEFI
+# Provides C standard library functions on top of UEFI APIs
+#
+# Copyright (c) 2026, Pegatron Corporation. All rights reserved.<BR>
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+#
+##
+
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = CCompat
+  FILE_GUID                      = a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d
+  MODULE_TYPE                    = BASE
+  VERSION_STRING                 = 1.0
+  LIBRARY_CLASS                  = CCompat
+
+[Sources]
+  CCompat.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  ShellPkg/ShellPkg.dec
+  GPIOtool/UefiGpioUty/UefiGpioUty.dec
+
+[LibraryClasses]
+  UefiBootServicesTableLib
+  UefiLib
+  BaseLib
+  BaseMemoryLib
+  MemoryAllocationLib
+
+[Protocols]
+  gEfiShellProtocolGuid
+
+[BuildOptions]
+  # Match the legacy GPIO build: do not treat compiler warnings as errors.
+  MSFT:*_*_*_CC_FLAGS = /w /WX-

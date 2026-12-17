@@ -23,14 +23,14 @@
 /* cJSON */
 /* JSON parser in C. */
 
-#include <string.h>
-#include <stdio.h>
-#include <math.h>
-#include <stdlib.h>
-#include <float.h>
-#include <limits.h>
-#include <ctype.h>
+#include <Library/CCompat/CCompat.h>
 #include "cJSON.h"
+
+//
+// Disable code-gen optimizations that emit MSVC library-helper references
+// (e.g. memset) which cannot be resolved in a UEFI /NODEFAULTLIB link.
+//
+#pragma optimize("", off)
 
 /* Determine the number of bits that an integer has using the preprocessor */
 #if INT_MAX == 32767

@@ -1,9 +1,7 @@
 //#ifndef _CJSONFUNCTION_H_ 
 //#define _CJSONFUNCTION_H_
 #include  <Library/cJSON/cJSON.h>
-#include  <stdio.h>
-#include  <stdlib.h>
-#include  <string.h>
+#include  <Library/CCompat/CCompat.h>
 //#include  <ctype.h>
 #define	MAX_DISPLAY_LINE	15
 

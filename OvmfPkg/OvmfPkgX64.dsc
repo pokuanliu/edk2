@@ -196,6 +196,8 @@
   MemEncryptTdxLib|OvmfPkg/Library/BaseMemEncryptTdxLib/BaseMemEncryptTdxLib.inf
   PeiHardwareInfoLib|OvmfPkg/Library/HardwareInfoLib/PeiHardwareInfoLib.inf
   DxeHardwareInfoLib|OvmfPkg/Library/HardwareInfoLib/DxeHardwareInfoLib.inf
+  CCompat|GPIOtool/UefiGpioUty/Library/CCompat/CCompat.inf
+  cjsonlib|GPIOtool/UefiGpioUty/Library/cJSON/cjson.inf
 
 !if $(SMM_REQUIRE) == FALSE
   LockBoxLib|OvmfPkg/Library/LockBoxLib/LockBoxBaseLib.inf
@@ -724,6 +726,11 @@
   # Microcode Module
   #
   MicroCode\UcodeRevCsv.inf
+
+  #
+  # GPIO Utility Module
+  #
+  GPIOtool/UefiGpioUty/Applications/UefiGpioUty.inf
 
   #
   # SEC Phase modules

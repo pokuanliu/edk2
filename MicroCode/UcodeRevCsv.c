@@ -64,7 +64,7 @@ UefiMain(IN EFI_HANDLE ImageHandle, IN EFI_SYSTEM_TABLE *SystemTable) {
 
   // Identify BSP index
   UINTN BspIndex = 0;
-  // mMp->WhoAmI(mMp, &BspIndex);
+  // mMp->WhoAmI(mMp, &BspIndex);取得真正的 BSP Index。
   // Fix Bug: 如果 WhoAmI() 失敗，程式應該報錯並返回，而不是假設 BSP index 為 0。
   Status = mMp->WhoAmI(mMp, &BspIndex);
   if (EFI_ERROR(Status)) {

@@ -28,7 +28,7 @@ extern "C"
 {
 #endif
 
-#include <stddef.h>
+#include <Library/CCompat/CCompat.h>
 
 /* cJSON Types: */
 #define cJSON_False  (1 << 0)

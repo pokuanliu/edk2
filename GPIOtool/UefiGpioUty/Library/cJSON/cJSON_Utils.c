@@ -1,8 +1,7 @@
-#include <ctype.h>
-#include <string.h>
-#include <stdlib.h>
-#include <stdio.h>
+#include <Library/CCompat/CCompat.h>
 #include "cJSON_Utils.h"
+
+#pragma optimize("", off)
 
 static char* cJSONUtils_strdup(const char* str)
 {

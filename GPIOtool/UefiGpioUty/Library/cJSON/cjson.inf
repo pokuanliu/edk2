@@ -19,15 +19,19 @@
 [Packages]
   MdePkg/MdePkg.dec
   MdeModulePkg/MdeModulePkg.dec
-  StdLib/StdLib.dec
   ShellPkg/ShellPkg.dec
+  GPIOtool/UefiGpioUty/UefiGpioUty.dec
 
 [LibraryClasses]
-	LibC
-  LibStdio
-  LibMath	
-	DebugLib
+  CCompat
+  DebugLib
+  BaseLib
   BaseMemoryLib
+  MemoryAllocationLib
+
+[BuildOptions]
+  # Legacy cJSON sources are not /W4 clean; suppress warnings.
+  MSFT:*_*_*_CC_FLAGS = /w /WX-
 
 #[BuildOptions]
 #  MSFT:*_*_*_CC_FLAGS    =  /c /Zi /nologo /Oi- /O2 /Oy- /D NDEBUG /D _LIB /D _MBCS /Gm- /EHsc /MD /fp:precise /Zc:wchar_t /Zc:forScope /FS /Gd /TC /analyze-

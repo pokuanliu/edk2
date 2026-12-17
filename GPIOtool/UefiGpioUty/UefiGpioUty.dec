@@ -6,9 +6,7 @@
 
 [Includes]
   Library/cJSON
-  ../StdLib/Include
-  ../StdLib/Include/X64
-  ../StdLib/Include/sys
+  Library/CCompat
 
 [Protocols]
 

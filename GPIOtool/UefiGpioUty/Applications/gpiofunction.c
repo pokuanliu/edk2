@@ -1,3 +1,4 @@
+#include <Library/CCompat/CCompat.h>
 #include <Library/UefiLib.h>
 #include <Library/ShellLib.h>
 #include <Library/UefiBootServicesTableLib.h> 	//For use gST and gBS
@@ -43,7 +44,7 @@ GetValidSMBIOSString(
         //
         Length = MAX_SMBIOS_STRING_SIZE - 1;
     }
-    StrnCpy (TempUnicodeString, UnicodeStr, Length);
+    StrnCpyS (TempUnicodeString, MAX_SMBIOS_STRING_SIZE, UnicodeStr, Length);
     Unicode2AsciiConversion (AsciiStr, TempUnicodeString);
 }
 

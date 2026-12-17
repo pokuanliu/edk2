@@ -3,8 +3,7 @@
 #include  <Library/ShellCEntryLib.h>
 #include  <Library/IoLib.h>
 //----------------------------------
-#include  <stdio.h>
-#include  <stdlib.h>
+#include  <Library/CCompat/CCompat.h>
 //#include  <string.h>
 //#include  <ctype.h>
 //----------------------------------
@@ -2516,9 +2515,77 @@ void GrabJsonData(char *dumpfilename, char *ExcelJsonfilename)
 // Jack_C002 -
 
 //---------------------------------------------MAIN---------------------------------------------
-int main(int argc, char *argv[])
+// ShellAppMain wrapper: converts CHAR16** argv to CHAR8** and calls GpioMain
+INTN
+EFIAPI
+ShellAppMain (
+  IN UINTN   Argc,
+  IN CHAR16  **Argv
+  )
+{
+  CHAR8   **AsciiArgv = NULL;
+  CHAR8    *AsciiArg = NULL;
+  UINTN    i;
+  UINTN    ArgLen;
+  INTN     Ret;
+
+  if (Argc > 0) {
+    AsciiArgv = AllocatePool (Argc * sizeof (CHAR8 *));
+    if (AsciiArgv == NULL) {
+      return -1;
+    }
+  }
+
+  for (i = 0; i < Argc; i++) {
+    ArgLen = StrLen (Argv[i]) * sizeof (CHAR8) + 1;
+    AsciiArg = AllocatePool (ArgLen);
+    if (AsciiArg == NULL) {
+      // Free previously allocated args
+      while (i > 0) {
+        FreePool (AsciiArgv[--i]);
+      }
+      FreePool (AsciiArgv);
+      return -1;
+    }
+    AsciiStrCpyS (AsciiArg, ArgLen, (CHAR8 *)Argv[i]);
+    // Simple CHAR16->CHAR8: truncate to 8-bit (sufficient for ASCII config filenames)
+    {
+      UINTN j = 0;
+      while (Argv[i][j] != 0 && j < ArgLen - 1) {
+        AsciiArg[j] = (CHAR8)(Argv[i][j] & 0x7F);
+        j++;
+      }
+      AsciiArg[j] = 0;
+    }
+    AsciiArgv[i] = AsciiArg;
+  }
+
+  Ret = GpioMain ((int)Argc, AsciiArgv);
+
+  if (AsciiArgv != NULL) {
+    for (i = 0; i < Argc; i++) {
+      FreePool (AsciiArgv[i]);
+    }
+    FreePool (AsciiArgv);
+  }
+
+  return Ret;
+}
+
+static int GpioMain(int argc, char *argv[])
 {
 	EFI_INPUT_KEY		*Key;
+
+	if (argc < 2) {
+		printf("Usage: UefiGpioUty.efi -?/-h\r\n");
+		printf("       UefiGpioUty.efi -g\r\n");
+		printf("       UefiGpioUty.efi -r <Group> <Pin Number>\r\n");
+		printf("       UefiGpioUty.efi -w <Group> <Pin> <Reg> <Level>\r\n");
+		printf("       UefiGpioUty.efi -d <Filename>\r\n");
+		printf("       UefiGpioUty.efi -i <Filename>\r\n");
+		printf("       UefiGpioUty.efi -c <dumpFile> <excelFile>\r\n");
+		return 0;
+	}
 	int	columns = 0, rows = 0, temp_columns = 0, temp_rows = 0;
 	int	selectNumber = 0, temp_selectNumber = 0, twentyCount = 0;			
 	int	CommCurr = 0;
