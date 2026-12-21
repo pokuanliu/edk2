@@ -3,6 +3,11 @@
 //   EFI_VARIABLE_* attribute combination, then reads them back and prints
 //   the actual stored attribute bitmap so the difference is observable.
 //
+//   Only the three combinations that OVMF reference firmware actually accepts
+//   (NV+BS+RT, volatile BS-only, NV+BS+RT with APPEND) are demonstrated.
+//   HER / RT-only-no-BS / AUTH combinations are rejected by OVMF with
+//   EFI_INVALID_PARAMETER at SetVariable time, so they are not exercised here.
+//
 // Build:
 //   This file is paired with OemNVRAMAttrDemo.inf.
 //
@@ -13,10 +18,7 @@
 //   NV       = EFI_VARIABLE_NON_VOLATILE
 //   BS       = EFI_VARIABLE_BOOTSERVICE_ACCESS
 //   RT       = EFI_VARIABLE_RUNTIME_ACCESS
-//   HER      = EFI_VARIABLE_HARDWARE_ERROR_RECORD
 //   APPEND   = EFI_VARIABLE_APPEND_WRITE
-//   AUTH     = EFI_VARIABLE_TIME_BASED_AUTHENTICATED_WRITE_ACCESS
-//              (requires a signature payload; the demo ATTEMPTS it and reports status)
 
 #include <Uefi.h>
 #include <Library/UefiLib.h>
@@ -29,7 +31,13 @@
 
 // A project-local GUID so the demo variables don't collide with anything
 // in the global namespace.
-STATIC CONST EFI_GUID gDemoGuid = {
+//
+// NOTE: deliberately NOT declared CONST -- gRT->SetVariable / GetVariable
+// take EFI_GUID *VendorGuid (non-const), and MSVC with /WX rejects passing
+// CONST EFI_GUID* through a non-const pointer parameter with C4090
+// ("different const qualifiers"). The contents of the GUID are not
+// modified, so this is just a typing-level adjustment.
+STATIC EFI_GUID gDemoGuid = {
     0xC0FFEEDE, 0x1234, 0x5678,
     { 0x9A, 0xBC, 0xDE, 0xF0, 0x11, 0x22, 0x33, 0x44 }
 };
@@ -67,7 +75,7 @@ DemoNvBsRt (
     VOID
     )
 {
-    CHAR16 *Name = L"DemoAttr_NV_BS_RT";
+    CHAR16 Name[] = L"DemoAttr_NV_BS_RT";
     UINT8 Data[] = { 0xDE, 0xAD, 0xBE, 0xEF };
     UINT32 Attrs = EFI_VARIABLE_NON_VOLATILE
                  | EFI_VARIABLE_BOOTSERVICE_ACCESS
@@ -92,7 +100,7 @@ DemoVolatileBs (
     VOID
     )
 {
-    CHAR16 *Name = L"DemoAttr_Volatile_BS";
+    CHAR16 Name[] = L"DemoAttr_Volatile_BS";
     UINT8 Data[] = { 0x01, 0x02, 0x03 };
     UINT32 Attrs = EFI_VARIABLE_BOOTSERVICE_ACCESS;   // No NV bit
 
@@ -116,7 +124,7 @@ DemoAppend (
     VOID
     )
 {
-    CHAR16 *Name = L"DemoAttr_Append";
+    CHAR16 Name[] = L"DemoAttr_Append";
     UINT8 Data1[] = { 0xAA };
     UINT8 Data2[] = { 0xBB, 0xCC };
     UINT32 Attrs = EFI_VARIABLE_NON_VOLATILE
@@ -136,85 +144,6 @@ DemoAppend (
 }
 
 //
-// Case 4: NV + BS + HER -- Hardware Error Record.
-//   Same persistence as a normal NV variable, but its contents are owned by
-//   the platform firmware / BMC and are surfaced to the OS through the
-//   Windows Hardware Error Architecture (WHEA) / Linux MCE/APEI path.
-//   Firmware writes the record; the OS reads it. Deleting it via the OS
-//   runtime is typically forbidden by policy (HER is "platform owned").
-//
-STATIC
-EFI_STATUS
-DemoHer (
-    VOID
-    )
-{
-    CHAR16 *Name = L"DemoAttr_HER";
-    UINT8 Data[] = { 0x48, 0x45, 0x52 }; // 'H','E','R'
-    UINT32 Attrs = EFI_VARIABLE_NON_VOLATILE
-                 | EFI_VARIABLE_BOOTSERVICE_ACCESS
-                 | EFI_VARIABLE_HARDWARE_ERROR_RECORD;
-
-    EFI_STATUS st = gRT->SetVariable(
-        Name, &gDemoGuid, Attrs, sizeof(Data), Data);
-    Print(L"[Case 4] NV+BS+HER  write -> %r\n", st);
-    return st;
-}
-
-//
-// Case 5: NV + RT (NO BS) -- RT-only access.
-//   Persists in NVRAM but is NOT visible to Boot Services code (BS bit is
-//   clear). Boot Services GetVariable/SetVariable on this name will return
-//   EFI_NOT_FOUND. Only RT code (after ExitBootServices) can read it.
-//   Used for secrets / keys that the OS expects to be the *only* reader.
-//
-STATIC
-EFI_STATUS
-DemoRtOnly (
-    VOID
-    )
-{
-    CHAR16 *Name = L"DemoAttr_RT_Only";
-    UINT8 Data[] = { 0x52, 0x54 }; // 'R','T'
-    UINT32 Attrs = EFI_VARIABLE_NON_VOLATILE
-                 | EFI_VARIABLE_RUNTIME_ACCESS;
-
-    EFI_STATUS st = gRT->SetVariable(
-        Name, &gDemoGuid, Attrs, sizeof(Data), Data);
-    Print(L"[Case 5] NV+RT (no BS)  write -> %r\n", st);
-    return st;
-}
-
-//
-// Case 6: AUTH (Time-Based Authenticated Write Access).
-//   This demo *does not* construct a real signature payload; that requires
-//   a PKCS#7 wrapper, a current monotonic count, and a signing key enrolled
-//   via db/dbx. Without those the call will fail with EFI_SECURITY_VIOLATION
-//   or EFI_NOT_FOUND, which is itself the educational point: the AUTH bit
-//   changes the meaning of SetVariable from "open write" to "must carry
-//   a valid signature; the variable name is mapped through db/dbx".
-//
-STATIC
-EFI_STATUS
-DemoAuthAttempt (
-    VOID
-    )
-{
-    CHAR16 *Name = L"DemoAttr_AUTH";
-    UINT8 Data[] = { 0x01 };
-    UINT32 Attrs = EFI_VARIABLE_NON_VOLATILE
-                 | EFI_VARIABLE_BOOTSERVICE_ACCESS
-                 | EFI_VARIABLE_RUNTIME_ACCESS
-                 | EFI_VARIABLE_TIME_BASED_AUTHENTICATED_WRITE_ACCESS;
-
-    EFI_STATUS st = gRT->SetVariable(
-        Name, &gDemoGuid, Attrs, sizeof(Data), Data);
-    Print(L"[Case 6] AUTH  write -> %r  (expected to fail without signature)\n",
-          st);
-    return st;
-}
-
-//
 // Read each demo variable back, print the attribute bitmap that the
 // firmware actually stored. This is the row that mirrors what OemNVRAM.c
 // prints when you run "read <Name> <Guid>".
@@ -225,13 +154,16 @@ ReadBackAndPrint (
     VOID
     )
 {
-    STATIC CONST CHAR16 *Names[] = {
+    //
+    // Mutable CHAR16 buffer per name (max 40 chars covers all entries below).
+    // Declared as a 2-D array so each row is a writable CHAR16[] that decays
+    // to CHAR16* at the call site -- no const-vs-non-const mismatch against
+    // gRT->GetVariable's CHAR16* parameter.
+    //
+    STATIC CHAR16 Names[][40] = {
         L"DemoAttr_NV_BS_RT",
         L"DemoAttr_Volatile_BS",
-        L"DemoAttr_Append",
-        L"DemoAttr_HER",
-        L"DemoAttr_RT_Only",
-        L"DemoAttr_AUTH"
+        L"DemoAttr_Append"
     };
 
     Print(L"\n=== Read-back (firmware-stored attribute bitmap) ===\n");
@@ -239,13 +171,13 @@ ReadBackAndPrint (
         UINTN  sz = 0;
         UINT32 attrs = 0;
         EFI_STATUS st = gRT->GetVariable(
-            (CHAR16*)Names[i], &gDemoGuid, &attrs, &sz, NULL);
+            Names[i], &gDemoGuid, &attrs, &sz, NULL);
 
         if (st == EFI_BUFFER_TOO_SMALL) {
             UINT8 *buf = AllocateZeroPool(sz);
             if (buf == NULL) { Print(L"%s: OOM\n", Names[i]); continue; }
             st = gRT->GetVariable(
-                (CHAR16*)Names[i], &gDemoGuid, &attrs, &sz, buf);
+                Names[i], &gDemoGuid, &attrs, &sz, buf);
             if (!EFI_ERROR(st)) {
                 Print(L"%s  size=%u\n", Names[i], (UINT32)sz);
                 PrintAttrs(attrs);
@@ -254,11 +186,11 @@ ReadBackAndPrint (
             }
             FreePool(buf);
         } else if (st == EFI_NOT_FOUND) {
-            // Case 5 (no BS bit) and Case 6 (AUTH failure) both end up here.
+            // Should not happen for the three cases below (all succeed in
+            // OVMF), but kept as a defensive branch in case the write was
+            // somehow rejected on a different firmware build.
             Print(L"%s  NOT FOUND  ", Names[i]);
             PrintAttrs(attrs);
-            Print(L"    (Case 5: NV+RT-only is invisible to BS GetVariable\n"
-                  L"     Case 6: AUTH write was rejected -- payload never persisted)\n");
         } else {
             Print(L"%s  GetVariable -> %r\n", Names[i], st);
         }
@@ -278,9 +210,6 @@ ShellAppMain (
     DemoNvBsRt();
     DemoVolatileBs();
     DemoAppend();
-    DemoHer();
-    DemoRtOnly();
-    DemoAuthAttempt();
 
     ReadBackAndPrint();
     return EFI_SUCCESS;

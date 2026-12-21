@@ -733,6 +733,11 @@
   GPIOtool/UefiGpioUty/Applications/UefiGpioUty.inf
 
   #
+  # OemNVRAMAttrDemo Module
+  #
+  NVRAM/OemNVRAMAttrDemo.inf
+
+  #
   # SEC Phase modules
   #
   OvmfPkg/Sec/SecMain.inf {
