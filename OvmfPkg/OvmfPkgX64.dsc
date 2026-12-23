@@ -738,6 +738,16 @@
   NVRAM/OemNVRAMAttrDemo.inf
 
   #
+  # CPUID Application Module
+  #
+  CPUID/Cpuid.inf
+
+  #
+  # PCIe Training F1 Module
+  #
+  Training/F1.inf
+
+  #
   # SEC Phase modules
   #
   OvmfPkg/Sec/SecMain.inf {
